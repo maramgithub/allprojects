@@ -1,0 +1,242 @@
+create a new repository
+go to https://gitlab.mynisum.com/projects/new -> click + -> Create blank project -> give project name (dotnetprograms/NodeJSPrograms) -> click create project button.
+
+https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+username: msrinivasa
+password : same password -( system login password )
+
+repo : https://gitlab.mynisum.com/msrinivasa/
+
+Plan to execute:-
+git init
+git add .
+git commit -m "first node js program"
+git branch -M main
+git remote add origin https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+git push -u origin main
+
+
+
+Actual executions:-
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms
+$ git init
+Initialized empty Git repository in D:/NODEJS/NodeJSPrograms/.git/
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (master)
+$ git branch -M main
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git add .
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   index.js
+
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git commit -m "First node js program"
+[main (root-commit) bc89dbf] First node js program
+ Committer: msrinivasa-beep <msrinivasa@nisum.com>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+)
+ create mode 100644 index.js
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git remote add origin https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push -u origin main
+To https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git pull
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 2.78 KiB | 63.00 KiB/s, done.
+From https://gitlab.mynisum.com/msrinivasa/nodejsprograms
+ * [new branch]      main       -> origin/main
+There is no tracking information for the current branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+If you wish to set tracking information for this branch you can do so with:
+
+    git branch --set-upstream-to=origin/<branch> main
+
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push -u origin main
+To https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push origin main
+To https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ ^C
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ ^C
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git rebase --continue
+fatal: no rebase in progress
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git pull origin main --rebase
+From https://gitlab.mynisum.com/msrinivasa/nodejsprograms
+ * branch            main       -> FETCH_HEAD
+Successfully rebased and updated refs/heads/main.
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 329 bytes | 164.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+   f0e0d9c..bf9070b  main -> main
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+
+
+
+=============================================
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git commit -m "Created program for Module Scope and IIFE "
+[main cc6fd58] Created program for Module Scope and IIFE
+ Committer: msrinivasa-beep <msrinivasa@nisum.com>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 4 files changed, 15 insertions(+)
+ create mode 100644 moduleprograms/program4/batman.js
+ create mode 100644 moduleprograms/program4/iife.js
+ create mode 100644 moduleprograms/program4/index.js
+ create mode 100644 moduleprograms/program4/superman.js
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+
+===============================================
+
+
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        moduleprograms/program5/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git add .
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git commit -m "Created program for Module Wrapper"
+[main 61fa8aa] Created program for Module Wrapper
+ Committer: msrinivasa-beep <msrinivasa@nisum.com>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 9 insertions(+)
+ create mode 100644 moduleprograms/program5/iife.js
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push origin manin
+error: src refspec manin does not match any
+error: failed to push some refs to 'https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git'
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push origin mani
+error: src refspec mani does not match any
+error: failed to push some refs to 'https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git'
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$ git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (5/5), 473 bytes | 157.00 KiB/s, done.
+Total 5 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://gitlab.mynisum.com/msrinivasa/nodejsprograms.git
+   cc6fd58..61fa8aa  main -> main
+
+msrinivasa@HYD-LW-22-01158 MINGW64 /d/NODEJS/NodeJSPrograms (main)
+$
+
+
+
+=======================================================================
+
+
+
+
+
+
+

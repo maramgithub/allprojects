@@ -1,0 +1,253 @@
+<!--
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>ReactiveProgramming</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>-->
+
+
+
+
+Introduction
+
+1. Spring Framework Introduction
+
+2. Create a Spring Boot Microservice
+
+3. Leverage Spring-Data-JPA Repository Interfaces
+
+4. Expose RESTful API's with Spring Data REST
+
+5. Expose RESTful API's with Spring MVC
+
+6. Best Practices
+
+7. Dockerized Microservices and Databases
+
+8. Create a RESTful MongoDB Microservice
+
+9. Create an API Gateway with Spring Cloud
+
+
+
+Spring Framework Introduction,Create a Spring Boot Microservice,Leverage Spring-Data-JPA Repository Interfaces,Expose RESTful API's with Spring Data REST,
+
+Expose RESTful API's with Spring MVC,Best Practices,Dockerized Microservices and Databases,Create a RESTful MongoDB Microservice,Create an API Gateway with Spring Cloud,
+
+Spring WebFlux
+Spring WebFlux Masterclass: Reactive Microservices
+
+
+Click on the Udemy course link to access the course.
+
+
+
+
+Section 2: Architectural Shift: Blocking I/O vs Reactive Web
+Section 3: Reactive Data Access: Spring Data R2DBC
+
+Hi praveen
+On Tuesday,Satya Kishore Golagani took interview for me for WAM project.
+Satya Prasad Munaganuri asked me to connect with you
+
+Satya Prasad Munaganuri
+Praveen Hasthalapuram
+
+
+On Tuesday, I attended an interview for the WAM project with Satya Kishore Golagani. 
+Satya Prasad Munaganuri asked me to connect with you regarding the interview.
+
+Section 4: R2DBC vs JDBC: Performance, Efficiency, and Resource Usage
+Section 5: Implementing Reactive APIs: CRUD
+
+granola
+
+Section 6: Input Validation and Reactive Error Handling
+
+Section 7: WebFilter: Interception and Cross-Cutting Logic
+
+Section 8: Router Functions / Functional Endpoints
+
+===================================================================
+
+React js started .
+
+------------
+PS D:\REACTJS\ReactJSPrograms> npx create-react-app hello-world
+npx : File C:\Program Files\nodejs\npx.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see 
+about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ npx create-react-app hello-world
++ ~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\REACTJS\ReactJSPrograms> 
+
+------------
+
+PS D:\REACTJS\ReactJSPrograms>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+  
+PS D:\REACTJS\ReactJSPrograms>npx create-react-app hello-world
+
+------------
+
+PS D:\REACTJS\ReactJSPrograms> cd .\hello-world\
+PS D:\REACTJS\ReactJSPrograms\hello-world> npm start
+PS D:\REACTJS\ReactJSPrograms>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+  
+PS D:\REACTJS\ReactJSPrograms>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS D:\REACTJS\ReactJSPrograms>npm start   
+------------
+
+ReactJS Tutorial - 1 - Introduction
+ReactJS Tutorial - 2 - Hello World  
+ReactJS Tutorial - 3 - Folder Structure 
+Introduction to react js ,Program to disply  Hello World, Folder Structure
+  
+ReactJS Tutorial - 4 - Components 
+ReactJS Tutorial - 5 - Functional Components
+ReactJS Tutorial - 6 - Class Components  
+ReactJS Tutorial - 7 - Hooks Update 
+ReactJS Tutorial - 8 - JSX 
+ReactJS Tutorial - 9 - Props 
+
+Components ,Functional Components,Class Components,Hooks Update, JSX ,Props
+
+
+ReactJS Tutorial - 10 - State
+ReactJS Tutorial - 11 - setState 
+ReactJS Tutorial - 12 - Destructuring props and state
+ReactJS Tutorial - 13 - Event Handling 
+ReactJS Tutorial - 14 - Binding Event Handlers 
+
+State,setState,Destructuring props and state,Event Handling,Binding Event Handlers 
+
+ReactJS Tutorial - 15 - Methods as props
+ReactJS Tutorial - 16 - Conditional Rendering
+ReactJS Tutorial - 17 - List Rendering 
+
+Methods as props,Conditional Rendering,List Rendering 
+
+
+ReactJS Tutorial - 18 - Lists and Keys 
+ReactJS Tutorial - 19 - Index as Key Anti-pattern
+ReactJS Tutorial - 20 - Styling and CSS Basics
+
+
+Lists and Keys,Index as Key Anti-pattern,Styling and CSS Basics
+
+ReactJS Tutorial - 21 - Basics of Form Handling
+ReactJS Tutorial - 22 - Component Lifecycle Methods
+ReactJS Tutorial - 23 - Component Mounting Lifecycle Methods
+
+Basics of Form Handling,Component Lifecycle Methods,Component Mounting Lifecycle Methods
+
+
+ReactJS Tutorial - 24 - Component Updating Lifecycle Methods 
+ReactJS Tutorial - 25 - Fragments
+ReactJS Tutorial - 26 - Pure Components
+
+Component Updating Lifecycle Methods,Fragments,Pure Components
+
+
+
+
+New style:-
+PS D:\REACTJS\ReactJSPrograms_Paycom> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS D:\REACTJS\ReactJSPrograms_Paycom> npm create vite@4.1.0                                     
+Need to install the following packages:
+create-vite@4.1.0
+Ok to proceed? (y) y
+
+> npx
+> cva
+
+√ Project name: ... ReactJSPrograms_Paycom
+√ Package name: ... reactjsprograms-paycom
+√ Select a framework: » React
+√ Select a variant: » TypeScript
+
+Scaffolding project in D:\REACTJS\ReactJSPrograms_Paycom\ReactJSPrograms_Paycom...
+
+Done. Now run:
+
+  cd ReactJSPrograms_Paycom
+  npm install
+  npm run dev
+
+PS D:\REACTJS\ReactJSPrograms_Paycom>
+PS D:\REACTJS\ReactJSPrograms_Paycom> cd .\ReactJSPrograms_Paycom\
+PS D:\REACTJS\ReactJSPrograms_Paycom\ReactJSPrograms_Paycom> npm i
+
+added 61 packages, and audited 62 packages in 19s
+
+7 packages are looking for funding
+  run `npm fund` for details
+
+3 vulnerabilities (1 low, 1 moderate, 1 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS D:\REACTJS\ReactJSPrograms_Paycom\ReactJSPrograms_Paycom> 
+
+
+17-07-2026 :-
+Applied for the following jobs:-
+New Application received for - IN862 - Albertsons - [ABS] Fullstack Developer
+New Application received for - IN872 - Macys - Sr backend Developer
+
+
+
+
+Hi Team,
+
+Please go through the internal job postings regularly and apply for relevant opportunities based on both your primary and secondary skills. 
+Even if an exact match is not available, be proactive to upskill yourself to align with the current business requirements and increase your deployment opportunities.
+
+https://sites.google.com/nisum.com/india-intranet/employee-corner/internal-job-postings?pli=1&authuser=0 
+
+Thanks,
+Jagath
+
+Thank you for the update. 
+I will regularly review the internal job postings and apply for opportunities that align with my primary and secondary skills.
+I will also continue to upskill myself in line with current business needs so that I am well-prepared for relevant opportunities and can improve my deployment prospects.
+
+
+
+
+
+Hi 
+Thank you for the update. 
+I will regularly review the internal job postings and apply for opportunities that align with my primary and secondary skills.
+
+Applied for the following jobs:
+IN862 - Albertsons - [ABS] Fullstack Developer
+IN872 - Macys - Sr backend Developer
+
+Regards,
+Maram Srinivasa Rao
+Email: msrinivasa@nisum.com
+Mobile: 9666992356
+
+
+
+
+
+
+
+

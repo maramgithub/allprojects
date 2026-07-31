@@ -1,0 +1,115 @@
+### CVS Pharmacy Platform Overview
+
+- Large US healthcare company providing end-to-end patient support
+  - Clinical reports, prescription management, medicine delivery, consultations
+  - Patients typically insured; system handles payments and benefits
+- Core system is a distributed microservices pharmacy platform
+  - Patient registration, prescriptions, medicine ordering, refill notifications, prescription review reminders
+  - Fully automated: notifications trigger before medicines run out (refill flow)
+- Two phases: legacy (older Spring Boot, Jenkins, older tech) and new architecture (migration in progress)
+
+### Migration and Enhancement Work
+
+- Primary ongoing work: migrating legacy services to new architecture
+  - Legacy uses Jenkins CI; new architecture uses GitHub Actions
+  - Jenkins being decommissioned as part of migration
+- Enhancement work runs in parallel
+  - Single services split into two or three based on business needs
+  - New requirements implemented as net-new services
+- Recent example: extracted a common Kafka consumer into a standalone generic service
+  - Previously each service had its own consumer doing the same work
+  - Now one shared consumer service; topic or bootstrap URL changes per request
+
+### Communication Architecture
+
+- Synchronous: REST Template for immediate-response inter-service calls
+- Asynchronous: WebFlux for high-throughput, reactive service communication
+  - Most async communication handled via WebFlux, not Kafka
+- Kafka used only in specific high-volume scenarios
+  - Notifications (payments, order delivery, refill triggers) converge into Kafka topics
+  - Individual services don’t generate enough volume to justify Kafka on their own
+- Trace ID (UUID) passed in every request header alongside the JWT security token
+
+### Security Architecture
+
+- JWT-based auth; token reused across services for a session duration
+- Users hosted on a cloud identity provider (likely GitHub Cloud / OAuth2)
+  - Client ID and secret configured per service
+  - Auth service validates user, generates JWT
+- Each service has a Spring Security filter that validates the token
+- Common security validation extracted into a shared custom library
+  - Library included in every service via parent POM; validation happens automatically
+
+### Custom Libraries and Shared Infrastructure
+
+- Common patterns extracted into reusable internal libraries (included via parent POM):
+  - Security/JWT validation library
+  - Structured/custom logging library (replaces standalone Log4j/Logback configs)
+- Caching: service-level caching via Spring Data (@Cacheable, @CacheEvict)
+  - Distributed caching via Redis (used by some team members; good to have awareness)
+
+### Deployment and CI/CD Pipeline
+
+- Build: Maven (primary); Gradle also in use
+- Containerization: Docker (wraps JAR and dependencies)
+- CI pipeline (new architecture): GitHub Actions
+  - Security scanning via Snyk on every push
+  - JUnit tests run; Docker image generated on pass
+- Deployment: Kubernetes via ArgoCD
+  - ArgoCD polls GitHub for config changes and notifies Kubernetes automatically
+  - Helm charts used for packaging
+- Cloud: GCP (visible in CI/CD logs; candidates unlikely to interact with it directly)
+- Sonar code coverage present in legacy; not confirmed integrated in new CI pipeline
+
+### Tech Stack Summary
+
+- Java 21 (use latest syntax/features when writing code samples)
+- Spring Boot 3.x, recently migrating to Spring Boot 4 (Spring Framework 6/7)
+- Spring Data JPA, Hibernate
+- WebFlux (reactive), REST Template (synchronous)
+- Kafka (selective use), Redis (distributed cache)
+- CompletableFuture / Executor Framework for high-throughput batch processing
+- Custom batch jobs (pure Java, not Spring Batch) with Executor thread pools
+- Error handling: try-catch, @ControllerAdvice; failures logged to a global DB table for reprocessing via batch
+
+### Interview Preparation Advice
+
+- Interview flow: intro/project description → theoretical questions → hands-on coding
+- Key tip: align project description with CVS architecture without copying it verbatim
+  - Mention microservices, WebFlux, JWT, custom libraries, distributed systems
+- Hands-on questions likely scenario-based (real project situations), not just DSA
+  - Example: how to improve a heavy REST Template method (answer: @Async, CompletableFuture, WebFlux)
+  - May also ask basic logic questions (array reversal, sorting) to test thinking
+- Brush up on: Spring Boot annotations, Spring Data JPA, Hibernate, caching, error handling, OWASP vulnerability categories
+- For unfamiliar topics: give a high-level overview only; do not deep-dive into unknown areas
+- Interviewers understand that a 10+ year engineer won’t recall every detail; a solid overview signals real experience
+- CVS described as cooperative, non-rigid clients; good environment to work in
+- Contact Michael if the briefing contact is unavailable before the interview
+
+### Next Steps
+
+- **Review OWASP top vulnerability categories**
+  - Know the category names to answer security questions confidently without deep-diving.
+- **Brush up on Java 21 and Spring Boot 4 features**
+  - Use latest syntax in any hands-on coding; fall back to older versions only if needed.
+- **Review CompletableFuture and Executor Framework**
+  - These are actively used in the project for high-throughput batch processing.
+  
+  
+  
+  JWT (JSON Web Token) is a compact, self-contained token format used to securely transmit user information (called claims) between parties. It typically contains details such as the user ID, roles, permissions, issuer, and expiration time, and is digitally signed to prevent tampering.
+
+OAuth 2.0 is an authorization framework that allows an application to access resources on behalf of a user without sharing the user's credentials. It defines how clients obtain and use access tokens.
+
+In most enterprise applications, OAuth 2.0 uses JWT as the access token format.
+
+
+
+JWT (JSON Web Token) is a compact, self-contained token format used to securely transmit user information (called claims) between parties. 
+It typically contains details such as the user ID, roles, permissions, issuer, and expiration time, and is digitally signed to prevent tampering.
+
+OAuth 2.0 is an authorization framework that allows an application to access resources on behalf of a user without sharing the user's credentials. 
+It defines how clients obtain and use access tokens.
+
+In most enterprise applications, OAuth 2.0 uses JWT as the access token format.
+

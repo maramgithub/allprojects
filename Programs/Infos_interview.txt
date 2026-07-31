@@ -1,0 +1,34 @@
+### Candidate Overview
+
+- Srinivasa: Senior Software Engineer at Nisum Consulting Services
+- 8 years total experience; Java, Spring Boot, Microservices, WebFlux, Reactive Programming
+- Current client: Alveston Safety (via Nisum)
+- Completed Round 1 before this session; this was a management/fitment assessment round
+
+### Current Project
+
+- Retail/e-commerce supply chain pricing platform for Alveston
+- Core workflow: vendor submits cost change requests, merchant approves, rejects, or sends back for negotiation
+- Four microservices: cost management, vendor info, user service, bracket pricing
+- Role: feature development, API design, Jira documentation, J-Unit testing, PR management
+
+### Notable Contribution
+
+- Proposed and implemented a feature toggles framework (Apache Toggles)
+  - Replaced hardcoded DB-flag approach with a UI-driven enable/disable mechanism
+  - Allows rapid feature rollback in production without code changes
+  - Accepted and fully adopted by the client
+
+### Background and Skills
+
+- Career started 2014 (software); 2003-2014 as Java lab faculty at Sri Hindu PG College, Hyderabad
+- Domain experience: retail/e-commerce (primary), supply chain (IBM product), banking (loan processing, early career)
+- Currently upgrading to Java 21: virtual threads, pattern matching, switch expressions
+- AI tooling: GitHub Copilot used for code suggestions and test case generation
+
+### Role and Project Details Shared
+
+- Position: US-based banking project (large bank, specific area TBD)
+- Java 21 likely; domain is banking
+- Shift expectation: crossover time with US client required; candidate confirmed flexibility for evening/night hours
+- Next step: HR discussion following this round

@@ -1,0 +1,161 @@
+Java 17 is a Long-Term Support (LTS) release, making it a popular choice for enterprise applications. It introduces several language improvements, performance enhancements, and new APIs while removing or deprecating outdated features.
+
+Key Java 17 Features
+1. Sealed Classes (Final)
+
+Restrict which classes can extend or implement a class/interface.
+
+public sealed class Shape
+    permits Circle, Rectangle { }
+
+public final class Circle extends Shape { }
+
+public final class Rectangle extends Shape { }
+
+Benefits:
+
+Better control over inheritance
+Improved maintainability
+Works well with pattern matching
+2. Pattern Matching for switch (Preview)
+
+Switch based on object type instead of manual casting.
+
+static String formatter(Object obj) {
+    return switch (obj) {
+        case Integer i -> "Integer: " + i;
+        case String s -> "String: " + s;
+        case null -> "Null";
+        default -> "Unknown";
+    };
+}
+
+Before Java 17:
+
+if (obj instanceof String) {
+    String s = (String) obj;
+}
+3. Pattern Matching for instanceof
+
+Introduced earlier and fully available in Java 17.
+
+if (obj instanceof String s) {
+    System.out.println(s.length());
+}
+
+No explicit cast required.
+
+4. Records (Final)
+
+Records provide concise immutable data classes.
+
+Before:
+
+public class Employee {
+    private final int id;
+    private final String name;
+
+    // constructor
+    // getters
+    // equals()
+    // hashCode()
+    // toString()
+}
+
+Java 17:
+
+public record Employee(int id, String name) { }
+
+Automatically generates:
+
+Constructor
+Getters
+equals()
+hashCode()
+toString()
+5. Text Blocks
+
+Write multi-line strings without excessive escaping.
+
+String json = """
+{
+    "name": "John",
+    "age": 30
+}
+""";
+
+Ideal for:
+
+SQL
+JSON
+XML
+HTML
+6. Enhanced Random Number Generators
+
+New RandomGenerator interface and improved algorithms.
+
+RandomGenerator random =
+    RandomGenerator.getDefault();
+
+System.out.println(random.nextInt());
+
+Provides:
+
+Better statistical quality
+Improved performance
+Multiple generator implementations
+7. Strong Encapsulation of JDK Internals
+
+Internal JDK APIs are strongly encapsulated.
+
+Benefit:
+
+Better security
+Cleaner code
+Encourages use of supported public APIs
+8. Foreign Function & Memory API (Preview)
+
+Allows Java to interact with native libraries without relying on JNI.
+
+Example use cases:
+
+C/C++ library integration
+High-performance native memory access
+9. New macOS Rendering Pipeline
+
+Uses Apple's Metal API instead of OpenGL for AWT/Swing applications on macOS, improving graphics performance and compatibility.
+
+10. Deprecation and Removal
+
+Java 17:
+
+Deprecates the Security Manager for future removal
+Removes RMI Activation
+Removes experimental AOT and Graal JIT compiler support from the JDK
+Deprecates the Applet API for future removal
+Performance Improvements
+Faster JVM startup
+Improved garbage collection
+Better memory usage
+Enhanced JIT optimizations
+Improved container support
+Why Upgrade to Java 17?
+✅ Long-Term Support (LTS)
+✅ Better performance
+✅ Reduced boilerplate with Records
+✅ Safer inheritance using Sealed Classes
+✅ Cleaner code with Pattern Matching
+✅ Enhanced security
+✅ Modern APIs and language improvements
+Most Important Features for Interviews
+Feature	Status	Importance
+Records	Final	⭐⭐⭐⭐⭐
+Sealed Classes	Final	⭐⭐⭐⭐⭐
+Pattern Matching for instanceof	Final	⭐⭐⭐⭐⭐
+Pattern Matching for switch	Preview	⭐⭐⭐⭐
+Text Blocks	Final	⭐⭐⭐⭐⭐
+Enhanced Random Generators	Final	⭐⭐⭐
+Foreign Function & Memory API	Preview	⭐⭐⭐
+Strong Encapsulation	Final	⭐⭐⭐⭐
+
+If you're preparing for Java interviews or migrating from Java 8/11, the features worth mastering first are Records, Sealed Classes, Pattern Matching, Text Blocks, and the general migration changes from Java 8 to Java 17.

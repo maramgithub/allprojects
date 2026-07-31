@@ -1,0 +1,32 @@
+class NumberTask implements Runnable {
+
+    private final boolean even;
+
+    public NumberTask(boolean even) {
+        this.even = even;
+    }
+
+    @Override
+    public void run() {
+        for (int i = 1; i <= 20; i++) {
+            if (even && i % 2 == 0) {
+                System.out.println(Thread.currentThread().getName() + " : " + i);
+            } else if (!even && i % 2 != 0) {
+                System.out.println(Thread.currentThread().getName() + " : " + i);
+            }
+        }
+    }
+}
+
+public class EvenOddRunnableDemo {
+
+    public static void main(String[] args) {
+
+        Thread evenThread = new Thread(new NumberTask(true), "Even Thread");
+        Thread oddThread = new Thread(new NumberTask(false), "Odd Thread");
+
+        evenThread.start();
+        oddThread.start();
+    }
+}
+

@@ -1,0 +1,121 @@
+Below are Java 8 Stream API solutions for the most common interview questions using your employeeList.
+
+1. Count Male and Female Employees
+Map<String, Long> genderCount = employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getGender,
+                Collectors.counting()));
+
+System.out.println(genderCount);
+
+Output
+
+{Male=11, Female=6}
+2. List All Departments
+employeeList.stream()
+        .map(Employee::getDepartment)
+        .distinct()
+        .forEach(System.out::println);
+3. Count Employees in Each Department
+Map<String, Long> deptCount = employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getDepartment,
+                Collectors.counting()));
+
+System.out.println(deptCount);
+4. Average Age of Male and Female Employees
+Map<String, Double> avgAge = employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getGender,
+                Collectors.averagingInt(Employee::getAge)));
+
+System.out.println(avgAge);
+5. Highest Paid Employee
+employeeList.stream()
+        .max(Comparator.comparingDouble(Employee::getSalary))
+        .ifPresent(System.out::println);
+6. Highest Paid Employee in Each Department
+Map<String, Optional<Employee>> result = employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getDepartment,
+                Collectors.maxBy(Comparator.comparingDouble(Employee::getSalary))));
+
+result.forEach((dept, emp) ->
+        System.out.println(dept + " -> " + emp.get()));
+7. Youngest Male Employee in Product Development
+employeeList.stream()
+        .filter(e -> e.getGender().equalsIgnoreCase("Male"))
+        .filter(e -> e.getDepartment().equalsIgnoreCase("Product Development"))
+        .min(Comparator.comparingInt(Employee::getAge))
+        .ifPresent(System.out::println);
+8. Employee with the Longest Tenure
+
+(Employee who joined earliest)
+
+employeeList.stream()
+        .min(Comparator.comparingInt(Employee::getYearOfJoining))
+        .ifPresent(System.out::println);
+9. Average Salary of Each Department
+Map<String, Double> avgSalary = employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getDepartment,
+                Collectors.averagingDouble(Employee::getSalary)));
+
+System.out.println(avgSalary);
+10. Partition Employees by Age (>25 and ≤25)
+Map<Boolean, List<Employee>> partition = employeeList.stream()
+        .collect(Collectors.partitioningBy(e -> e.getAge() > 25));
+
+partition.forEach((k, v) ->
+        System.out.println(k + " -> " + v));
+11. Group Employees by Department
+Map<String, List<Employee>> group = employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getDepartment));
+
+group.forEach((dept, emp) ->
+        System.out.println(dept + " -> " + emp));
+12. Second Highest Salary
+employeeList.stream()
+        .sorted(Comparator.comparingDouble(Employee::getSalary).reversed())
+        .skip(1)
+        .findFirst()
+        .ifPresent(System.out::println);
+13. Top 3 Highest Paid Employees
+employeeList.stream()
+        .sorted(Comparator.comparingDouble(Employee::getSalary).reversed())
+        .limit(3)
+        .forEach(System.out::println);
+14. Employees Joined After 2015
+employeeList.stream()
+        .filter(e -> e.getYearOfJoining() > 2015)
+        .forEach(System.out::println);
+15. Department with Highest Average Salary
+employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getDepartment,
+                Collectors.averagingDouble(Employee::getSalary)))
+        .entrySet()
+        .stream()
+        .max(Map.Entry.comparingByValue())
+        .ifPresent(System.out::println);
+16. Total Salary Paid by Company
+double totalSalary = employeeList.stream()
+        .mapToDouble(Employee::getSalary)
+        .sum();
+
+System.out.println(totalSalary);
+17. Total Number of Employees
+long count = employeeList.stream().count();
+
+System.out.println(count);
+18. Names of Employees in HR
+employeeList.stream()
+        .filter(e -> e.getDepartment().equals("HR"))
+        .map(Employee::getName)
+        .forEach(System.out::println);
+19. Employee with Lowest Salary
+employeeList.stream()
+        .min(Comparator.comparingDouble(Employee::getSalary))
+        .ifPresent(System.out::println);
+20. Highest Salary in Each Department
+employeeList.stream()
+        .collect(Collectors.groupingBy(Employee::getDepartment,
+                Collectors.collectingAndThen(
+                        Collectors.maxBy(Comparator.comparingDouble(Employee::getSalary)),
+                        Optional::get)))
+        .forEach((dept, emp) ->
+                System.out.println(dept + " -> " + emp));

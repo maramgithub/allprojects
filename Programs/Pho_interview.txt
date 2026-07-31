@@ -1,0 +1,98 @@
+Design a SpringBoot based REST micro-service for an entity "Product" (POST).
+
+What are the steps you will follow to develop this microservice with Validation and global exception handling? 
+
+What are the layers involved and what logic will go into each of these layers?
+
+Write Log statement
+
+
+@Data
+@NoArgConstructor
+@AllArgCons
+class ProductDto
+{
+private int id;
+@NotNull
+private String name;
+private double price;
+}
+
+@Data
+@NoArgConstructor
+@Entity("product")
+class Product
+{
+@Id
+private int id;
+private String name;
+private double price;
+}
+
+
+@RestController
+@RequestMapping("/products")
+@SL4J
+class ProductController
+{
+
+@Autowired
+private ProductService productService;
+
+@PostMapping
+public ResposeEntity save(@RequestBody @valid ProductDto productDto){
+ log.info("in controller");
+  productService.save(productDto);
+}
+
+}
+
+@Service
+class ProductService{
+@Autowired
+private ProductRepository productRepository;
+
+ public void save(ProductDto productDto){
+ log.info("in service");
+   Product product=new Product();
+   product.setId(productDto.getId());
+   //calculation 
+   productRepository.save(product);
+ }
+}
+
+
+ProductRepository:--
+interface ProductRepository extends JPARepository<Product ,Integer>
+{
+}
+
+
+@ControlAdvice
+class GlobalExceptionHandler{
+@ExceptionHandler(ProductNotFound.class)
+public ErrorResponse handleExceptoion(ProductNotFound pnf)
+{
+ ErrorResponse errorResponse=new ErrorResponse();
+errorResponse.setStatus(400);
+errorResponse.setMessage(pnf.getMessge());
+return errorResponse
+}
+
+@Data
+@NoArgConstructor
+@AllArgCons
+class ErrorResponse
+{
+  private int status;
+  private String message;
+  private TimeStamp timeStamp;
+}
+
+}
+
+
+
+
+
+ 

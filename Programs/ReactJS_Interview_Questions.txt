@@ -1,0 +1,34 @@
+RaghuRam Appavari	FE	Goutham and Bhavya Dalwadi		
+
+"
+1.What is React props drilling
+2.What is Redux and Redux flow
+3.Program to write code Increment and decrement counter with common button component
+4.What is express js
+5.How to get data from server using express js
+6.What is middleware in nodejs
+7.React life cycle hooks of class and functional components
+8.Angurlar lifecycle which is compared to react lifecycle
+9.How to implement custom pipes and custom directives in Angular
+10.Route guards in Angular
+11. Observerables in Angular
+12.what are method available in routing in node js
+"		
+
+
+
+Akhilesh Sinha	React	04-11-2025	10	25-06-2026	ABS		Bhavya and Girish		
+
+1)Tell me about your recent projects
+2)How will you decide the component should be CSR or SSR
+3)What is Prop Drilling, why is it a bad practice and what are the ways to prevent it
+4)What is Reconcillation?
+5)Controlled and uncontrolled components?
+6)How JSX works?
+7)Do we need to configure babel manually?
+8)coding challenge - 
+1. filter a product list based on the categories like type, availability etc. 
+2. sort the list in ascending and dscending order by Name, Price etc																
+
+
+

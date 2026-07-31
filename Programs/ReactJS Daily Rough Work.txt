@@ -1,0 +1,253 @@
+
+React js started .
+
+------------
+PS D:\REACTJS\ReactJSPrograms> npx create-react-app hello-world
+npx : File C:\Program Files\nodejs\npx.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see 
+about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ npx create-react-app hello-world
++ ~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS D:\REACTJS\ReactJSPrograms> 
+
+------------
+
+PS D:\REACTJS\ReactJSPrograms>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+  
+PS D:\REACTJS\ReactJSPrograms>npx create-react-app hello-world
+
+------------
+
+PS D:\REACTJS\ReactJSPrograms> cd .\hello-world\
+PS D:\REACTJS\ReactJSPrograms\hello-world> npm start
+PS D:\REACTJS\ReactJSPrograms>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+  
+PS D:\REACTJS\ReactJSPrograms>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS D:\REACTJS\ReactJSPrograms>npm start   
+------------
+
+ReactJS Tutorial - 1 - Introduction
+ReactJS Tutorial - 2 - Hello World  
+ReactJS Tutorial - 3 - Folder Structure 
+Introduction to react js ,Program to disply  Hello World, Folder Structure
+  
+ReactJS Tutorial - 4 - Components 
+ReactJS Tutorial - 5 - Functional Components
+ReactJS Tutorial - 6 - Class Components  
+ReactJS Tutorial - 7 - Hooks Update 
+ReactJS Tutorial - 8 - JSX 
+ReactJS Tutorial - 9 - Props 
+
+Components ,Functional Components,Class Components,Hooks Update, JSX ,Props
+
+
+ReactJS Tutorial - 10 - State
+ReactJS Tutorial - 11 - setState 
+ReactJS Tutorial - 12 - Destructuring props and state
+ReactJS Tutorial - 13 - Event Handling 
+ReactJS Tutorial - 14 - Binding Event Handlers 
+
+State,setState,Destructuring props and state,Event Handling,Binding Event Handlers 
+
+ReactJS Tutorial - 15 - Methods as props
+ReactJS Tutorial - 16 - Conditional Rendering
+ReactJS Tutorial - 17 - List Rendering 
+
+Methods as props,Conditional Rendering,List Rendering 
+
+
+ReactJS Tutorial - 18 - Lists and Keys 
+ReactJS Tutorial - 19 - Index as Key Anti-pattern
+ReactJS Tutorial - 20 - Styling and CSS Basics
+
+
+Lists and Keys,Index as Key Anti-pattern,Styling and CSS Basics
+
+ReactJS Tutorial - 21 - Basics of Form Handling
+ReactJS Tutorial - 22 - Component Lifecycle Methods
+ReactJS Tutorial - 23 - Component Mounting Lifecycle Methods
+
+Basics of Form Handling,Component Lifecycle Methods,Component Mounting Lifecycle Methods
+
+
+ReactJS Tutorial - 24 - Component Updating Lifecycle Methods 
+ReactJS Tutorial - 25 - Fragments
+ReactJS Tutorial - 26 - Pure Components
+
+Component Updating Lifecycle Methods,Fragments,Pure Components
+
+
+
+
+From Paycom New style:-
+
+React Fundamentals
+Functional Components & JSX
+
+00:00:00 Course Intro
+00:01:55 Prerequisites
+00:02:43 What is React?
+00:04:57 Setting Up the Development Environment 
+00:06:24 Creating a React App
+00:09:17 Project Structure
+00:11:20 Creating a React Component
+00:16:41 How React Works
+00:19:00 React Ecosystem
+00:21:04 Building Components
+00:21:40 Creating a ListGroup Component
+00:27:15 Fragments
+00:29:42 Rendering Lists
+00:33:11 Conditional Rendering
+00:38:36 Handling Events
+00:44:43 Managing State
+00:50:44 Passing Data Via Props
+00:54:42 Passing Functions Via Props
+00:58:27 State Vs Props
+01:00:00 Passing Children
+01:05:04 Inspecting Components with React Dev Tools 
+01:07:14 Exercise: Building a Button Component 
+01:14:15 Exercise: Showing an Alert
+
+
+PS D:\REACTJS\ReactJSPrograms_Paycom> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS D:\REACTJS\ReactJSPrograms_Paycom> npm create vite@4.1.0                                     
+Need to install the following packages:
+create-vite@4.1.0
+Ok to proceed? (y) y
+
+> npx
+> cva
+
+√ Project name: ... ReactJSPrograms_Paycom
+√ Package name: ... reactjsprograms-paycom
+√ Select a framework: » React
+√ Select a variant: » TypeScript
+
+Scaffolding project in D:\REACTJS\ReactJSPrograms_Paycom\ReactJSPrograms_Paycom...
+
+Done. Now run:
+
+  cd ReactJSPrograms_Paycom
+  npm install
+  npm run dev
+
+PS D:\REACTJS\ReactJSPrograms_Paycom>
+PS D:\REACTJS\ReactJSPrograms_Paycom> cd .\ReactJSPrograms_Paycom\
+PS D:\REACTJS\ReactJSPrograms_Paycom\ReactJSPrograms_Paycom> npm i
+
+added 61 packages, and audited 62 packages in 19s
+
+7 packages are looking for funding
+  run `npm fund` for details
+
+3 vulnerabilities (1 low, 1 moderate, 1 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS D:\REACTJS\ReactJSPrograms_Paycom\ReactJSPrograms_Paycom> 
+
+
+
+Course Intro,Prerequisites,What is React?,Setting Up the Development Environment,Creating a React App
+
+Project Structure,Creating a React Component,How React Works,React Ecosystem
+
+Building Components,Creating a ListGroup Component,Fragments,Rendering Lists
+
+Conditional Rendering,Handling Events,Managing State,Passing Data Via Props
+
+Passing Functions Via Props,State Vs Props
+
+
+| Part       | Topics                                                                                                     | Focus                   |
+| ---------- | ---------------------------------------------------------------------------------------------------------- | ----------------------- |
+| **Part 1** | Intro, Prerequisites, React Basics, Environment Setup, Project Structure, How React Works, React Ecosystem | React Fundamentals      |
+| **Part 2** | Creating Components, Building Components, ListGroup, Fragments                                             | Components              |
+| **Part 3** | Rendering Lists, Conditional Rendering                                                                     | Rendering UI            |
+| **Part 4** | Handling Events, Managing State                                                                            | Interactivity & State   |
+| **Part 5** | Passing Data via Props, Passing Functions via Props, State vs Props                                        | Component Communication |
+
+
+
+
+
+
+
+
+
+
+
+
+React Hooks useState Tutorial
+
+
+
+
+
+React Hooks Course - All React Hooks Explained
+00:00 		| Intro
+01:41 		| UseState
+15:19 		| UseReducer
+27:12 		| UseEffect
+38:52 		| UseRef
+46:44 		| UseLayoutEffect
+52:49 		| UseImperativeHandle
+01:01:09 	| UseContext
+01:09:29 	| UseMemo
+01:18:55 	| UseCallback
+
+
+
+Passing Children,
+Inspecting Components with React Dev Tools,
+Exercise: Building a Button Component,
+Exercise: Showing an Alert
+
+
+React Hooks useState Tutorial,
+React Hooks Course - All React Hooks Explained,
+Intro,
+UseState,
+
+UseReducer,
+UseEffect,
+UseRef,
+UseLayoutEffect,
+
+UseImperativeHandle,
+UseContext,
+UseMemo,
+UseCallback
+
+
+
+
+Part 1- Introduction to JavaScript
+Part 2- What is DOM (Document Object Model)? How to write a JavaScript program?
+
+Part 3- Visual Studio Code| Live server Extension | JavaScript Comments & Statements
+Part 4- JavaScript Variables & Data Types
+Part 5- JavaScript Operators
+
+Part 6- Conditional Statements in JavaScript | If | If else | switch case
+Part 7- Loops & Jumping statements in JavaScript | while | do while | for
+Part 8- Functions in JavaScript
+
+Part 9- Working with Objects in JavaScript
+Part 10- Arrays in JavaScript
+Part 11- Array Methods in JavaScript
+
+Part 12- Date Constructor in JavaScript | How To Create Digital Clock using JS
+Part 13- Strings & Numbers in JavaScript
+Part 14- OOPS - Class, Object, Methods & Constructor in JavaScript
+Part 15- OOPS - static keyword in JavaScript
+
+Part 16- OOPS - Encapsulation in JavaScript
+Part 17- OOPS - Inheritance | Overriding | super Keyword in JavaScript
+Part 18- OOPS - Prototype in JavaScript
+Part 19- OOPS - Polymorphism in JavaScript
+Part 20- Converting a JSON Text to a JavaScript Object
